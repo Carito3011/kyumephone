@@ -1,7 +1,7 @@
 {
-  "ultima_version": 11,
-  "apk_url": "https://USUARIO.github.io/kyume/kyume.apk",
-  "apk_sha256": "PEGA_AQUI_EL_SHA256_DEL_APK",
+  "ultima_version": 14,
+  "apk_url": "https://raw.githubusercontent.com/carito3011/kyumephone/main/kyume.apk",
+  "apk_sha256": "48c630139b16e0fb22c865da91789abea586fa04f52af181420bde93fcdc5945",
 
   "todos": {
     "permitir": [],
