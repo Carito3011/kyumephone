@@ -1,0 +1,20 @@
+{
+  "ultima_version": 11,
+  "apk_url": "https://USUARIO.github.io/kyume/kyume.apk",
+  "apk_sha256": "PEGA_AQUI_EL_SHA256_DEL_APK",
+
+  "todos": {
+    "permitir": [],
+    "quitar": [],
+    "instalar": []
+  },
+
+  "celulares": {
+    "KY-ABCD-EF23": {
+      "nombre": "Ejemplo: celular de la abuela",
+      "permitir": ["us.zoom.videomeetings"],
+      "quitar": ["com.spotify.music"],
+      "instalar": ["com.nequi.MobileApp"]
+    }
+  }
+}
