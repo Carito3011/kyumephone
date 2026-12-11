@@ -1,7 +1,7 @@
 {
-  "ultima_version": 20,
+  "ultima_version": 21,
   "apk_url": "https://raw.githubusercontent.com/carito3011/kyumephone/main/kyume.apk",
-  "apk_sha256": "810af5d19a246e9938bf707494710748a6ea512ca722ae25b413beda9b380e17",
+  "apk_sha256": "1d59c9eb66df89647aad0276567850a95f64ffbc5ea01364ade829e475b10474",
   "todos": {
     "mensaje": "Nuevo modo quiosco activado",
     "descanso": {
