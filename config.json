@@ -2,19 +2,30 @@
   "ultima_version": 18,
   "apk_url": "https://raw.githubusercontent.com/carito3011/kyumephone/main/kyume.apk",
   "apk_sha256": "d78aaa5f0e70b113f39f9a1f883bb626fedd69714076bdb5cbad4b140f6ba1f8",
-
   "todos": {
+    "mensaje": "",
+    "descanso": {
+      "desde": "",
+      "hasta": ""
+    },
     "permitir": [],
     "quitar": [],
     "instalar": []
   },
-
   "celulares": {
-    "KY-ABCD-EF23": {
-      "nombre": "Ejemplo: celular de la abuela",
-      "permitir": ["us.zoom.videomeetings"],
-      "quitar": ["com.spotify.music"],
-      "instalar": ["com.nequi.MobileApp"]
+    "KY-9HW2-TB27": {
+      "nombre": "Mi celular",
+      "mensaje": "",
+      "descanso": {
+        "desde": "",
+        "hasta": ""
+      },
+      "permitir": [],
+      "quitar": [],
+      "instalar": [
+        "com.whatsapp.w4b",
+        "com.waze"
+      ]
     }
   }
 }
