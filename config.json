@@ -1,7 +1,7 @@
 {
-  "ultima_version": 21,
+  "ultima_version": 18,
   "apk_url": "https://raw.githubusercontent.com/carito3011/kyumephone/main/kyume.apk",
-  "apk_sha256": "1d59c9eb66df89647aad0276567850a95f64ffbc5ea01364ade829e475b10474",
+  "apk_sha256": "d78aaa5f0e70b113f39f9a1f883bb626fedd69714076bdb5cbad4b140f6ba1f8",
   "todos": {
     "mensaje": "Nuevo modo quiosco activado",
     "descanso": {
@@ -26,10 +26,12 @@
       },
       "logins": [],
       "permitir": [],
-      "quitar": [],
-      "instalar": [
+      "quitar": [
         "com.whatsapp.w4b",
-        "com.waze"
+        "artists.spotify.com"
+      ],
+      "instalar": [
+        "com.spotify.s4a"
       ]
     }
   }
