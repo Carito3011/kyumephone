@@ -25,7 +25,8 @@
         "hasta": ""
       },
       "logins": [
-        "www.spotify.com"
+        "www.spotify.com",
+        "accounts.spotify.com"
       ],
       "permitir": [],
       "quitar": [],
