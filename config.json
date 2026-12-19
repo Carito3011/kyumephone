@@ -17,7 +17,7 @@
     "instalar": []
   },
   "celulares": {
-    "KY-9HW2-TB27": {
+    "KY-CCH2-UCNE": {
       "nombre": "Mi celular",
       "mensaje": "",
       "descanso": {
@@ -26,12 +26,20 @@
       },
       "logins": [],
       "permitir": [],
-      "quitar": [
-        "com.whatsapp.w4b",
-        "artists.spotify.com"
-      ],
+      "quitar": [],
       "instalar": [
-        "com.spotify.s4a"
+        "com.spotify.music",
+        "com.google.android.apps.tachyon",
+        "us.zoom.videomeetings",
+        "com.google.android.apps.dynamite",
+        "com.google.android.gm",
+        "com.whatsapp",
+        "com.google.android.apps.youtube.music",
+        "com.google.android.apps.translate",
+        "com.google.android.apps.maps",
+        "com.waze",
+        "juvomobileinc.tigoshop.co",
+        "com.sirma.mobile.bible.android"
       ]
     }
   }
