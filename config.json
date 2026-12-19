@@ -24,23 +24,12 @@
         "desde": "",
         "hasta": ""
       },
-      "logins": [],
+      "logins": [
+        "www.spotify.com"
+      ],
       "permitir": [],
       "quitar": [],
-      "instalar": [
-        "com.spotify.music",
-        "com.google.android.apps.tachyon",
-        "us.zoom.videomeetings",
-        "com.google.android.apps.dynamite",
-        "com.google.android.gm",
-        "com.whatsapp",
-        "com.google.android.apps.youtube.music",
-        "com.google.android.apps.translate",
-        "com.google.android.apps.maps",
-        "com.waze",
-        "juvomobileinc.tigoshop.co",
-        "com.sirma.mobile.bible.android"
-      ]
+      "instalar": []
     }
   }
 }
