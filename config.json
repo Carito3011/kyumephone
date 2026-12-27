@@ -30,7 +30,9 @@
       ],
       "permitir": [],
       "quitar": [],
-      "instalar": []
+      "instalar": [
+        "com.frontrow.vlog"
+      ]
     }
   }
 }
