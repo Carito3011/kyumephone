@@ -1,9 +1,9 @@
 {
-  "ultima_version": 25,
+  "ultima_version": 24,
   "apk_url": "https://raw.githubusercontent.com/carito3011/kyumephone/main/kyume.apk",
-  "apk_sha256": "6f204d865923c0c616df022a3f23a5f2f9c23e8e711a809dc1dba0eff3026535",
+  "apk_sha256": "9494f2cf394f27392a40a2b4db00ce6b4460ff0f035c6b2fcea1ebc320e19e49",
   "todos": {
-    "mensaje": "Nuevo modo quiosco activado",
+    "mensaje": "",
     "descanso": {
       "desde": "",
       "hasta": ""
@@ -17,8 +17,8 @@
     "instalar": []
   },
   "celulares": {
-    "KY-HTUX-UJS8": {
-      "nombre": "Celular de hector",
+    "KY-CCH2-UCNE": {
+      "nombre": "Mi celular",
       "mensaje": "",
       "descanso": {
         "desde": "",
@@ -28,13 +28,10 @@
         "www.spotify.com",
         "accounts.spotify.com"
       ],
-      "modo_grande": true,
       "permitir": [],
       "quitar": [],
       "instalar": [
-        "com.todo1.mobile",
-        "com.nequi.MobileApp",
-        "com.waze"
+        "com.frontrow.vlog"
       ]
     }
   }
