@@ -1,4 +1,3 @@
-
 {
   "ultima_version": 26,
   "apk_url": "https://raw.githubusercontent.com/carito3011/kyumephone/main/kyume.apk",
@@ -32,7 +31,7 @@
       "permitir": [],
       "quitar": [],
       "instalar": [
-        "com.frontrow.vlog"
+        "com.facebook.stella"
       ]
     },
     "KY-HTUX-UJS8": {
@@ -49,11 +48,7 @@
       ],
       "permitir": [],
       "quitar": [],
-      "instalar": [
-        "com.todo1.mobile",
-        "com.nequi.MobileApp",
-        "com.waze"
-      ]
+      "instalar": null
     }
   }
 }
