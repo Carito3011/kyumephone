@@ -1,7 +1,8 @@
+
 {
-  "ultima_version": 25,
+  "ultima_version": 26,
   "apk_url": "https://raw.githubusercontent.com/carito3011/kyumephone/main/kyume.apk",
-  "apk_sha256": "9494f2cf394f27392a40a2b4db00ce6b4460ff0f035c6b2fcea1ebc320e19e49",
+  "apk_sha256": "8113b0729368d3f18fd5ed3a8423d8c0d8dddd9a9de61c4c69414676892b231f",
   "todos": {
     "mensaje": "",
     "descanso": {
@@ -39,3 +40,20 @@
       "mensaje": "",
       "descanso": {
         "desde": "",
+        "hasta": ""
+      },
+      "modo_grande": true,
+      "logins": [
+        "www.spotify.com",
+        "accounts.spotify.com"
+      ],
+      "permitir": [],
+      "quitar": [],
+      "instalar": [
+        "com.todo1.mobile",
+        "com.nequi.MobileApp",
+        "com.waze"
+      ]
+    }
+  }
+}
