@@ -17,8 +17,8 @@
     "instalar": []
   },
   "celulares": {
-    "KY-CCH2-UCNE": {
-      "nombre": "Mi celular",
+    "KY-HTUX-UJS8": {
+      "nombre": "Celular de hector",
       "mensaje": "",
       "descanso": {
         "desde": "",
@@ -28,10 +28,13 @@
         "www.spotify.com",
         "accounts.spotify.com"
       ],
+      "modo_grande": true,
       "permitir": [],
       "quitar": [],
       "instalar": [
-        "com.frontrow.vlog"
+        "com.todo1.mobile",
+        "com.nequi.MobileApp",
+        "com.waze"
       ]
     }
   }
