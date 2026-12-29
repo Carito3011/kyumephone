@@ -29,10 +29,8 @@
         "accounts.spotify.com"
       ],
       "permitir": [],
-      "quitar": [],
-      "instalar": [
-        "com.facebook.stella"
-      ]
+      "quitar": ["com.facebook.stella"],
+      "instalar": []
     },
     "KY-HTUX-UJS8": {
       "nombre": "Celular de hector",
